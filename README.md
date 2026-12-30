@@ -5,7 +5,7 @@
 VocalForge listens to a monophonic vocal and pulls it onto the notes of the
 scale you choose, in real time, with a vintage valve-amp style interface.
 
-![VocalForge](assets/VocalForge1.png)
+![VocalForge](VocalForge1.jpg)
 
 ## Features
 
