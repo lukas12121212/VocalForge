@@ -28,16 +28,25 @@ scale you choose, in real time, with a vintage valve-amp style interface.
 
 ## Download
 
-Grab the latest `VocalForge.vst3` from the
-[**Releases**](../../releases) page, unzip it into:
+Get the latest beta from **Gumroad**:
+**https://kaligulaking.gumroad.com/l/vocalforge**
 
-```
-C:\Program Files\Common Files\VST3\
-```
+The Gumroad ZIP contains the prebuilt `VocalForge.vst3`, a `README.txt` with
+install instructions, and third-party licence notices. No build tools needed.
 
-and restart your DAW (Cubase, Reaper, FL Studio, Ableton, …).
+### Manual install (from the Gumroad ZIP)
+
+1. Close your DAW (Cubase, Reaper, FL Studio, Ableton, etc.)
+2. Extract `VocalForge.vst3` from the ZIP
+3. Copy the `VocalForge.vst3` folder into:
+   ```
+   C:\Program Files\Common Files\VST3\
+   ```
+4. Start your DAW, rescan plugins, and load VocalForge on a vocal track
 
 ## Building from source
+
+If you prefer to build it yourself, the source is right here on GitHub.
 
 Requirements: CMake ≥ 3.22, a C++17 compiler (MSVC / Visual Studio 2022
 recommended). JUCE 8.0.4 and Signalsmith Stretch are fetched automatically.
@@ -47,11 +56,20 @@ cmake -B build
 cmake --build build --config Release --target VocalForge_VST3
 ```
 
-The plugin ends up in
-`build/VocalForge_artefacts/Release/VST3/VocalForge.vst3`.
+The plugin ends up in:
+```
+build/VocalForge_artefacts/Release/VST3/VocalForge.vst3
+```
+
+Or on Windows, run `.\deploy.ps1` from the repo root — it configures (first
+run), builds, and copies the VST3 into `C:\Program Files\Common Files\VST3\`.
 
 ## License
 
-MIT — see [LICENSE](LICENSE). Built with the
-[JUCE](https://juce.com) framework and
-[Signalsmith Stretch](https://github.com/Signalsmith-Audio/signalsmith-stretch).
+VocalForge source code is **MIT** — see [LICENSE](LICENSE).
+
+The distributed binary is built with [JUCE](https://juce.com) (dual-licensed
+AGPLv3 / commercial) and distributed under **AGPLv3** — full notice in
+`LICENSES/JUCE.txt` inside the release ZIP. Built with
+[Signalsmith Stretch](https://github.com/Signalsmith-Audio/signalsmith-stretch)
+(MIT).
