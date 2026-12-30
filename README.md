@@ -73,3 +73,7 @@ AGPLv3 / commercial) and distributed under **AGPLv3** — full notice in
 `LICENSES/JUCE.txt` inside the release ZIP. Built with
 [Signalsmith Stretch](https://github.com/Signalsmith-Audio/signalsmith-stretch)
 (MIT).
+
+
+
+![VocalForge Screenshot](VocalForge-Screenshot.png)
