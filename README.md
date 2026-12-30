@@ -81,8 +81,8 @@ AGPLv3 / commercial) and distributed under **AGPLv3** — full notice in
 
 ## Support
 
-VocalForge is free to download (pay-what-you-want on [Gumroad](https://kaligulaking.gumroad.com/l/vocalforge)). 
+VocalForge is free to download (pay-what-you-want on [Gumroad](https://kaligulaking.gumroad.com/l/vocalforge)).
 
-If you find it useful and want to support development, you can:
-- Name a fair price at Gumroad checkout
+If you find it useful and want to support development:
+- **Name a fair price** at Gumroad checkout (€0 is fine — download free!)
 - ☕ [Buy me a coffee](https://buymeacoffee.com/lukassimunf)
