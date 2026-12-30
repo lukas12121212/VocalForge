@@ -1,5 +1,5 @@
 cmake_minimum_required(VERSION 3.22)
-project(VocalForge VERSION 1.0.0 LANGUAGES CXX)
+project(VocalForge VERSION 0.1.0 LANGUAGES CXX)
 
 set(CMAKE_CXX_STANDARD 17)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
@@ -33,6 +33,7 @@ set(SIGNALSMITH_INCLUDE_DIR "${signalsmith_stretch_SOURCE_DIR}")
 # ---- Plugin target ----
 juce_add_plugin(VocalForge
   COMPANY_NAME "VocalForge Audio"
+  BUNDLE_ID "com.vocalforge.audio"
   IS_SYNTH FALSE
   NEEDS_MIDI_INPUT FALSE
   NEEDS_MIDI_OUTPUT FALSE
@@ -57,6 +58,8 @@ target_compile_definitions(VocalForge PUBLIC
 )
 
 target_include_directories(VocalForge PRIVATE "${SIGNALSMITH_INCLUDE_DIR}")
+
+target_compile_options(VocalForge PRIVATE $<$<CXX_COMPILER_ID:MSVC>:/wd4244 /wd4267 /wd4305>)
 
 target_link_libraries(VocalForge PRIVATE
   juce::juce_audio_utils

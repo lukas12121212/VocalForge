@@ -3,6 +3,13 @@
 
 $ErrorActionPreference = "Stop"
 
+# First run: no build cache yet -> configure (downloads JUCE + builds juceaide).
+if (-not (Test-Path "$PSScriptRoot\build\CMakeCache.txt")) {
+    Write-Host "Configuring (first run, downloads JUCE, 2-5 min)..." -ForegroundColor Cyan
+    cmake -S $PSScriptRoot -B "$PSScriptRoot\build" -G "Visual Studio 17 2022" -A x64
+    if ($LASTEXITCODE -ne 0) { Write-Error "Configure failed."; exit 1 }
+}
+
 Write-Host "Building VocalForge (Release)..." -ForegroundColor Cyan
 cmake --build "$PSScriptRoot\build" --config Release
 if ($LASTEXITCODE -ne 0) { Write-Error "Build failed."; exit 1 }
