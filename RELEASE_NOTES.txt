@@ -1,0 +1,54 @@
+VocalForge 1.0 — Real-time vocal pitch correction (VST3, Windows)
+=================================================================
+
+INSTALLATION
+------------
+1. Unzip this folder.
+2. Copy the whole "VocalForge.vst3" folder (it is a folder!) into:
+      C:\Program Files\Common Files\VST3\
+   (You may need administrator rights.)
+3. Restart your DAW and add VocalForge to a vocal track.
+
+If your DAW does not show it: run a plugin rescan in the DAW's plugin
+manager, and make sure the file landed at
+C:\Program Files\Common Files\VST3\VocalForge.vst3\Contents\x86_64-win\VocalForge.vst3
+
+QUICK START
+-----------
+1. Set RANGE to match the voice (e.g. "Low (A1-C4)" for a male rap voice,
+   "Deep" for very low voices, "Alto"/"Soprano" for high voices).
+2. Set KEY and SCALE to the song's key. Use "Chromatic" if unsure.
+3. Turn CORRECTION up (85%+) and RETUNE SPEED down (1-10 ms) for hard tune;
+   CORRECTION ~70% with RETUNE 40-60 ms for a natural correction.
+4. Try the presets: T-Pain Hard, Modern Pop, Natural Vox, Deep Voice Lock,
+   Choir Stack, Cher 1998.
+5. HARMONY (interval in semitones) + HARMONY MIX add a second voice;
+   DOUBLER adds thickness. Both can be pushed past 100% for extreme stacks.
+
+CONTROLS
+--------
+CORRECTION   How much of the pitch error is removed (0-100%).
+RETUNE SPEED How fast the correction glides to the note (1-400 ms).
+HUMANIZE     How much of the singer's vibrato survives (0-100%).
+THRESHOLD    Dead zone in cents: errors smaller than this are left alone.
+MIX / OUTPUT Dry-wet blend and output gain.
+KEY / SCALE  Musical target scale.
+STYLE        Natural Tune / Hard Tune.
+FX           Modern / Vintage / Robot.
+RANGE        Vocal range of the singer (speeds up detection, fewer errors).
+HARMONY      Interval of the harmony voice (-24..+24 st) and its mix.
+DOUBLER      Amount of the +12-cent double voice.
+
+The window is resizable: drag the bottom-right corner of the plugin window
+in your DAW.
+
+SYSTEM REQUIREMENTS
+-------------------
+Windows 10/11 (64-bit), a VST3-compatible host (Cubase, Reaper, FL Studio,
+Ableton Live 11+, Studio One, ...).
+
+LICENSE / SUPPORT
+-----------------
+Personal and commercial use allowed. Redistribution of the plugin itself
+is not permitted without permission.
+Contact: [your email / website here]

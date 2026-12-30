@@ -1,0 +1,14 @@
+# Build output
+build/
+dist/
+*.vcxproj
+*.vcxproj.filters
+*.sln
+
+# User-specific
+CMakeUserPresets.json
+*.user
+
+# OS junk
+Thumbs.db
+.DS_Store
