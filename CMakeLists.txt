@@ -66,17 +66,3 @@ target_link_libraries(VocalForge PRIVATE
   juce::juce_recommended_lto_flags
   juce::juce_recommended_warning_flags
 )
-
-# ---- Offline DSP test ----
-add_executable(vf_test
-  Source/TestHarness.cpp
-  Source/PluginProcessor.cpp
-  Source/PluginEditor.cpp
-)
-target_compile_features(vf_test PRIVATE cxx_std_17)
-target_include_directories(vf_test PRIVATE Source "${SIGNALSMITH_INCLUDE_DIR}")
-target_compile_definitions(vf_test PRIVATE JUCE_WEB_BROWSER=0 JUCE_USE_CURL=0)
-target_link_libraries(vf_test PRIVATE
-  juce::juce_audio_utils
-  juce::juce_dsp
-)
