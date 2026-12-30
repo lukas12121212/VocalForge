@@ -1,4 +1,4 @@
-# VocalForge-VST
+# VocalForge VST
 
 **Real-time vocal pitch correction (autotune) plugin — VST3 for Windows.**
 
