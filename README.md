@@ -29,7 +29,9 @@ scale you choose, in real time, with a vintage valve-amp style interface.
 
 ## Demo
 
-[![VocalForge Demo Video](https://img.youtube.com/vi/_t96_hBZgG4/maxresdefault.jpg)](https://youtu.be/_t96_hBZgG4)
+[![Watch the VocalForge Demo Video](https://img.youtube.com/vi/_t96_hBZgG4/hqdefault.jpg)](https://youtu.be/_t96_hBZgG4)
+
+▶️ **[CLICK HERE TO WATCH THE DEMO VIDEO](https://youtu.be/_t96_hBZgG4)**
 
 ## Download
 
