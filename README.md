@@ -26,6 +26,11 @@ scale you choose, in real time, with a vintage valve-amp style interface.
   Lock, Choir Stack, Cher 1998.
 - **Resizable UI** — scales from half to double size, fits any monitor.
 
+
+## Demo
+
+[![VocalForge demo](VocalForge-Screenshot.png)](https://youtu.be/_t96_hBZgG4)
+
 ## Download
 
 Get the latest beta from **Gumroad**:
